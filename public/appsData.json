@@ -1,0 +1,370 @@
+[
+  {
+    "id": 1,
+    "image": "https://picsum.photos/400/300?random=1",
+    "title": "Task management app",
+    "companyName": "HERO.IO",
+    "description": "TaskFlow is a highly advanced productivity and task management application designed to help individuals, freelancers, teams, and organizations manage their daily workflow in a structured and efficient way. It provides a modern and intuitive interface where users can create tasks, assign priorities, set deadlines, and track progress in real time. The application is built using scalable architecture and optimized performance techniques to ensure smooth experience across all devices. Users can organize tasks into projects, boards, lists, and timelines, making it suitable for both personal productivity and enterprise-level project management. TaskFlow includes smart reminders and notification systems that ensure users never miss important deadlines, meetings, or scheduled work. It also provides collaboration tools where teams can communicate, assign tasks, and share updates seamlessly within a single workspace. Cloud synchronization ensures that all data is automatically backed up and accessible from any device including mobile, tablet, and desktop. The app also includes analytics dashboards that display productivity insights, task completion rates, and performance trends over time. Offline mode allows users to continue working without internet connection. Strong encryption and security systems protect user data from unauthorized access. TaskFlow is designed not only to manage tasks but also to improve productivity, reduce stress, and help users achieve goals efficiently through structured planning and execution tools.",
+    "size": 45,
+    "reviews": 1200,
+    "ratingAvg": 4.8,
+    "downloads": 50000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 765 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://picsum.photos/400/300?random=2",
+    "title": "Messaging app",
+    "companyName": "NovaTech",
+    "description": "ChatSphere is a next-generation secure communication platform built to provide fast, reliable, and private messaging for users worldwide. It supports real-time text messaging, voice messages, high-quality audio and video calls, and large group conversations with hundreds of participants. The app is designed with end-to-end encryption ensuring that all messages, calls, and shared files remain completely private and protected from third-party access. Users can send images, videos, documents, and other media instantly without quality loss. ChatSphere includes advanced group management tools that allow admins to control members, assign roles, and manage discussions efficiently. The platform is optimized for low bandwidth usage, making it accessible even in areas with slow internet connections. It also supports message editing, deletion, reactions, and scheduled messages for better communication control. Cloud backup ensures that chat history is always safe and recoverable. Multi-device support allows seamless switching between mobile, tablet, and desktop without losing data. The interface is clean and user-friendly, making it easy for anyone to use. ChatSphere combines speed, security, and modern communication features into one powerful application.",
+    "size": 60,
+    "reviews": 2400,
+    "ratingAvg": 4.7,
+    "downloads": 120000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 1725 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://picsum.photos/400/300?random=3",
+    "title": "Fitness app",
+    "companyName": "Wellness Hub",
+    "description": "FitPulse is a comprehensive health and fitness tracking application designed to help users build and maintain a healthy lifestyle through structured monitoring, personalized guidance, and real-time analytics. It tracks daily physical activities such as steps, running distance, calories burned, heart rate, sleep quality, and workout performance. The application uses intelligent algorithms to generate personalized workout plans based on user goals such as weight loss, muscle gain, endurance improvement, or general fitness maintenance. FitPulse integrates with wearable devices like smartwatches and fitness bands to collect accurate health data and provide deeper insights into overall well-being. Users can view progress through detailed charts and analytics that show improvements over time. The app includes goal-setting features where users can define daily, weekly, and monthly targets and receive reminders to stay consistent. It also provides guided workout sessions, yoga routines, meditation programs, and breathing exercises for mental wellness. Gamification features like badges, streaks, and challenges keep users motivated. Offline tracking and cloud sync ensure uninterrupted usage and secure data storage. FitPulse helps users develop long-term healthy habits and improve overall lifestyle quality.",
+    "size": 75,
+    "reviews": 3100,
+    "ratingAvg": 4.9,
+    "downloads": 200000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 90 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 2355 }
+    ]
+  },
+
+  {
+    "id": 4,
+    "image": "https://picsum.photos/400/300?random=4",
+    "title": "Photo editor",
+    "companyName": "PixelSoft",
+    "description": "PhotoMagic is an advanced AI-powered photo editing application designed to help users transform ordinary images into professional-quality visuals. It includes a wide range of editing tools such as background removal, color correction, lighting adjustment, filters, retouching, and object removal. The app is suitable for both beginners and professionals, offering one-click enhancement for quick editing and advanced manual controls for detailed customization. Users can create social media-ready content using templates, stickers, frames, and text editing features. It supports high-resolution exports without quality loss, making it ideal for professional use. AI-based suggestions help users automatically improve image quality and composition. The application also includes cloud storage, allowing users to save and access projects anytime from any device. PhotoMagic is designed with a simple, fast, and intuitive interface to ensure smooth user experience. It is widely used for personal photography, social media content creation, and professional design work.",
+    "size": 110,
+    "reviews": 1800,
+    "ratingAvg": 4.6,
+    "downloads": 95000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 450 },
+      { "name": "5 star", "count": 1110 }
+    ]
+  },
+
+  {
+    "id": 5,
+    "image": "https://picsum.photos/400/300?random=5",
+    "title": "Learning platform",
+    "companyName": "Learnify",
+    "description": "EduPrime is an online learning platform designed for students and professionals to gain knowledge through structured courses, interactive lessons, quizzes, and certifications. It provides personalized learning paths based on user interests and skill levels. The platform supports progress tracking, performance analytics, and achievement badges to motivate learners. Users can learn programming, design, business, and many other skills through video tutorials and practice exercises. EduPrime also includes community forums where learners can interact, ask questions, and solve problems together. Offline learning support allows users to download content and study without internet access. The platform is designed to make education more accessible, engaging, and effective for everyone.",
+    "size": 90,
+    "reviews": 2200,
+    "ratingAvg": 4.5,
+    "downloads": 130000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 170 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1300 }
+    ]
+  },
+
+  {
+    "id": 6,
+    "image": "https://picsum.photos/400/300?random=6",
+    "title": "Travel app",
+    "companyName": "SkyRoute",
+    "description": "TravelGo helps users plan and book trips easily with flights, hotels, and travel packages. It provides price comparison, itinerary planning, and secure payment options. Users can manage all travel details in one place. The app also gives real-time updates for flights and bookings, making travel planning smooth and stress-free.",
+    "size": 85,
+    "reviews": 1600,
+    "ratingAvg": 4.4,
+    "downloads": 88000,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 420 },
+      { "name": "5 star", "count": 905 }
+    ]
+  },
+
+  {
+    "id": 7,
+    "image": "https://picsum.photos/400/300?random=7",
+    "title": "Coding platform",
+    "companyName": "DevCore",
+    "description": "CodeMaster is a coding practice platform designed to improve programming skills through challenges, quizzes, and interactive coding environments. It supports multiple languages and provides structured learning paths for beginners and advanced developers. Users can solve real-world problems and track progress over time.",
+    "size": 55,
+    "reviews": 3400,
+    "ratingAvg": 4.9,
+    "downloads": 250000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 2590 }
+    ]
+  },
+
+  {
+    "id": 8,
+    "image": "https://picsum.photos/400/300?random=8",
+    "title": "Music app",
+    "companyName": "TuneBox",
+    "description": "MusicWave is a music streaming platform that offers millions of songs across different genres. Users can create playlists, discover new music, and enjoy personalized recommendations. It provides high-quality audio streaming and smooth playback across all devices.",
+    "size": 70,
+    "reviews": 4100,
+    "ratingAvg": 4.8,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 850 },
+      { "name": "5 star", "count": 3055 }
+    ]
+  },
+
+  {
+    "id": 9,
+    "image": "https://picsum.photos/400/300?random=9",
+    "title": "Finance app",
+    "companyName": "MoneyWise",
+    "description": "FinancePro helps users manage personal finances by tracking income, expenses, and budgets. It provides financial reports, charts, and saving goals. The app improves financial awareness and helps users make better money decisions.",
+    "size": 65,
+    "reviews": 1400,
+    "ratingAvg": 4.3,
+    "downloads": 76000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 670 }
+    ]
+  },
+
+  {
+    "id": 10,
+    "image": "https://picsum.photos/400/300?random=10",
+    "title": "Recipe app",
+    "companyName": "Kitchen Labs",
+    "description": "RecipeBook provides thousands of recipes with step-by-step cooking instructions. Users can explore cuisines, cooking techniques, and meal plans. It helps beginners and professionals cook delicious meals easily.",
+    "size": 40,
+    "reviews": 1700,
+    "ratingAvg": 4.6,
+    "downloads": 99000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 985 }
+    ]
+  },
+  
+  {
+    "id": 11,
+    "image": "https://picsum.photos/400/300?random=11",
+    "title": "AI Chat Assistant",
+    "companyName": "NextAI Labs",
+    "description": "AI Chat Assistant is a next-generation artificial intelligence powered productivity platform designed to help users in communication, content creation, learning, and daily task management. It uses advanced natural language processing to understand user queries and provide human-like responses. Users can generate emails, summaries, ideas, reports, and automate repetitive workflows. It supports multilingual conversations, voice input, and smart contextual memory that improves responses over time. The app also includes task management tools, reminders, and scheduling features to help users stay organized. Cloud synchronization ensures data is accessible across devices securely. It is built for students, professionals, and businesses to increase productivity and reduce manual effort in digital work environments.",
+    "size": 48,
+    "reviews": 3200,
+    "ratingAvg": 4.9,
+    "downloads": 450000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 2370 }
+    ]
+  },
+  {
+    "id": 12,
+    "image": "https://picsum.photos/400/300?random=12",
+    "title": "Fitness Pro",
+    "companyName": "FitZone Studio",
+    "description": "Fitness Pro is a complete fitness and health tracking application designed to help users improve physical fitness, monitor health metrics, and maintain a healthy lifestyle. It includes workout plans, calorie tracking, step counting, heart rate monitoring, sleep analysis, and hydration reminders. Users can follow AI-generated fitness programs based on their goals such as weight loss, muscle gain, or endurance building. It supports wearable device integration for real-time health data. The app also includes progress charts, workout history, and motivational challenges to keep users consistent. Social features allow sharing achievements and competing with friends.",
+    "size": 52,
+    "reviews": 2800,
+    "ratingAvg": 4.8,
+    "downloads": 390000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 90 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 2050 }
+    ]
+  },
+  {
+    "id": 13,
+    "image": "https://picsum.photos/400/300?random=13",
+    "title": "Travel Explorer",
+    "companyName": "Adventure Labs",
+    "description": "Travel Explorer is a smart travel planning application that helps users discover destinations, plan trips, and manage travel experiences efficiently. It provides hotel recommendations, flight suggestions, itinerary planning, budget tracking, and interactive maps. Users can explore tourist attractions, local food spots, and cultural landmarks. The app includes offline map access, currency converter, and weather updates for travelers. AI-based itinerary suggestions help optimize travel plans based on user preferences. Group travel planning features allow collaboration with friends and family.",
+    "size": 61,
+    "reviews": 2400,
+    "ratingAvg": 4.7,
+    "downloads": 320000,
+    "ratings": [
+      { "name": "1 star", "count": 18 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 85 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 1762 }
+    ]
+  },
+  {
+    "id": 14,
+    "image": "https://picsum.photos/400/300?random=14",
+    "title": "Recipe Master",
+    "companyName": "Kitchen Cloud",
+    "description": "Recipe Master is a cooking and meal planning application that provides thousands of recipes with step-by-step instructions, ingredient lists, and nutrition information. Users can search recipes by ingredients, cuisine type, cooking time, and dietary preferences. It includes AI-based meal suggestions, grocery list generation, video tutorials, and cooking timers. Users can save favorite recipes and create personal cookbooks. Offline access allows cooking without internet. The app supports sharing recipes with others and offers nutritional tracking for healthy eating habits.",
+    "size": 44,
+    "reviews": 1900,
+    "ratingAvg": 4.6,
+    "downloads": 270000,
+    "ratings": [
+      { "name": "1 star", "count": 22 },
+      { "name": "2 star", "count": 48 },
+      { "name": "3 star", "count": 95 },
+      { "name": "4 star", "count": 420 },
+      { "name": "5 star", "count": 1315 }
+    ]
+  },
+  {
+    "id": 15,
+    "image": "https://picsum.photos/400/300?random=15",
+    "title": "Music Stream",
+    "companyName": "SoundWave",
+    "description": "Music Stream is a digital music platform offering millions of songs, podcasts, and radio stations. It provides personalized playlists, offline listening, and AI-based music recommendations. Users can create playlists, follow artists, and explore trending music globally. High-quality audio streaming ensures smooth listening experience. The app adapts suggestions based on user behavior and listening history.",
+    "size": 39,
+    "reviews": 3600,
+    "ratingAvg": 4.8,
+    "downloads": 520000,
+    "ratings": [
+      { "name": "1 star", "count": 18 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 2622 }
+    ]
+  },
+  {
+    "id": 16,
+    "image": "https://picsum.photos/400/300?random=16",
+    "title": "Photo Editor Pro",
+    "companyName": "PixelCraft",
+    "description": "Photo Editor Pro is a professional editing tool that allows users to enhance images using filters, effects, AI enhancements, background removal, and collage creation. It is designed for content creators and social media users who want high-quality visuals. The app supports advanced editing tools, brightness adjustment, color correction, and creative templates for posts and stories.",
+    "size": 56,
+    "reviews": 2500,
+    "ratingAvg": 4.7,
+    "downloads": 340000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 110 },
+      { "name": "4 star", "count": 580 },
+      { "name": "5 star", "count": 1740 }
+    ]
+  },
+  {
+    "id": 17,
+    "image": "https://picsum.photos/400/300?random=17",
+    "title": "Language Master",
+    "companyName": "LinguaTech",
+    "description": "Language Master helps users learn new languages using interactive lessons, quizzes, speaking practice, grammar training, and pronunciation correction powered by AI. It supports multiple languages and adapts learning difficulty based on user progress.",
+    "size": 34,
+    "reviews": 1800,
+    "ratingAvg": 4.5,
+    "downloads": 210000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 430 },
+      { "name": "5 star", "count": 1145 }
+    ]
+  },
+  {
+    "id": 18,
+    "image": "https://picsum.photos/400/300?random=18",
+    "title": "Task Manager",
+    "companyName": "Productive Inc",
+    "description": "Task Manager helps users organize tasks, projects, deadlines, and team collaboration. It includes reminders, progress tracking, and productivity analytics.",
+    "size": 29,
+    "reviews": 1400,
+    "ratingAvg": 4.4,
+    "downloads": 180000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 360 },
+      { "name": "5 star", "count": 835 }
+    ]
+  },
+  {
+    "id": 19,
+    "image": "https://picsum.photos/400/300?random=19",
+    "title": "Movie Finder",
+    "companyName": "CinemaVerse",
+    "description": "Movie Finder helps users discover trending movies, watch trailers, and get recommendations based on preferences.",
+    "size": 41,
+    "reviews": 2600,
+    "ratingAvg": 4.7,
+    "downloads": 330000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 95 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1855 }
+    ]
+  },
+  {
+    "id": 20,
+    "image": "https://picsum.photos/400/300?random=20",
+    "title": "Expense Tracker",
+    "companyName": "MoneyWise",
+    "description": "Expense Tracker helps users manage budgets, track spending, and analyze financial habits with smart dashboards and reports.",
+    "size": 31,
+    "reviews": 1600,
+    "ratingAvg": 4.5,
+    "downloads": 220000,
+    "ratings": [
+      { "name": "1 star", "count": 24 },
+      { "name": "2 star", "count": 52 },
+      { "name": "3 star", "count": 110 },
+      { "name": "4 star", "count": 410 },
+      { "name": "5 star", "count": 1004 }
+    ]
+  }
+]
