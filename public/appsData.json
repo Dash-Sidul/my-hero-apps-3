@@ -8,12 +8,12 @@
     "size": 45,
     "reviews": 1200,
     "ratingAvg": 4.8,
-    "downloads": 50000,
+    "downloads": 50,
     "ratings": [
-      { "name": "1 star", "count": 20 },
-      { "name": "2 star", "count": 35 },
-      { "name": "3 star", "count": 80 },
-      { "name": "4 star", "count": 300 },
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 135 },
+      { "name": "3 star", "count": 380 },
+      { "name": "4 star", "count": 500 },
       { "name": "5 star", "count": 765 }
     ]
   },
@@ -26,12 +26,12 @@
     "size": 60,
     "reviews": 2400,
     "ratingAvg": 4.7,
-    "downloads": 120000,
+    "downloads": 12,
     "ratings": [
-      { "name": "1 star", "count": 25 },
-      { "name": "2 star", "count": 50 },
-      { "name": "3 star", "count": 100 },
-      { "name": "4 star", "count": 500 },
+      { "name": "1 star", "count": 425 },
+      { "name": "2 star", "count": 850 },
+      { "name": "3 star", "count": 1100 },
+      { "name": "4 star", "count": 1400 },
       { "name": "5 star", "count": 1725 }
     ]
   },
@@ -44,12 +44,12 @@
     "size": 75,
     "reviews": 3100,
     "ratingAvg": 4.9,
-    "downloads": 200000,
+    "downloads": 20,
     "ratings": [
-      { "name": "1 star", "count": 15 },
-      { "name": "2 star", "count": 40 },
-      { "name": "3 star", "count": 90 },
-      { "name": "4 star", "count": 600 },
+      { "name": "1 star", "count": 215 },
+      { "name": "2 star", "count": 540 },
+      { "name": "3 star", "count": 990 },
+      { "name": "4 star", "count": 1600 },
       { "name": "5 star", "count": 2355 }
     ]
   },
@@ -63,12 +63,12 @@
     "size": 110,
     "reviews": 1800,
     "ratingAvg": 4.6,
-    "downloads": 95000,
+    "downloads": 95,
     "ratings": [
-      { "name": "1 star", "count": 40 },
-      { "name": "2 star", "count": 60 },
-      { "name": "3 star", "count": 140 },
-      { "name": "4 star", "count": 450 },
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 260 },
+      { "name": "3 star", "count": 440 },
+      { "name": "4 star", "count": 850 },
       { "name": "5 star", "count": 1110 }
     ]
   },
@@ -82,12 +82,12 @@
     "size": 90,
     "reviews": 2200,
     "ratingAvg": 4.5,
-    "downloads": 130000,
+    "downloads": 13,
     "ratings": [
-      { "name": "1 star", "count": 50 },
-      { "name": "2 star", "count": 80 },
-      { "name": "3 star", "count": 170 },
-      { "name": "4 star", "count": 600 },
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 380 },
+      { "name": "3 star", "count": 570 },
+      { "name": "4 star", "count": 900 },
       { "name": "5 star", "count": 1300 }
     ]
   },
@@ -101,13 +101,13 @@
     "size": 85,
     "reviews": 1600,
     "ratingAvg": 4.4,
-    "downloads": 88000,
+    "downloads": 88,
     "ratings": [
-      { "name": "1 star", "count": 45 },
-      { "name": "2 star", "count": 70 },
-      { "name": "3 star", "count": 160 },
-      { "name": "4 star", "count": 420 },
-      { "name": "5 star", "count": 905 }
+      { "name": "1 star", "count": 245 },
+      { "name": "2 star", "count": 570 },
+      { "name": "3 star", "count": 960 },
+      { "name": "4 star", "count": 1420 },
+      { "name": "5 star", "count": 1905 }
     ]
   },
 
@@ -120,12 +120,12 @@
     "size": 55,
     "reviews": 3400,
     "ratingAvg": 4.9,
-    "downloads": 250000,
+    "downloads": 25,
     "ratings": [
-      { "name": "1 star", "count": 10 },
-      { "name": "2 star", "count": 20 },
-      { "name": "3 star", "count": 80 },
-      { "name": "4 star", "count": 700 },
+      { "name": "1 star", "count": 310 },
+      { "name": "2 star", "count": 520 },
+      { "name": "3 star", "count": 980 },
+      { "name": "4 star", "count": 1700 },
       { "name": "5 star", "count": 2590 }
     ]
   },
@@ -139,12 +139,12 @@
     "size": 70,
     "reviews": 4100,
     "ratingAvg": 4.8,
-    "downloads": 500000,
+    "downloads": 50,
     "ratings": [
-      { "name": "1 star", "count": 25 },
-      { "name": "2 star", "count": 50 },
-      { "name": "3 star", "count": 120 },
-      { "name": "4 star", "count": 850 },
+      { "name": "1 star", "count": 425 },
+      { "name": "2 star", "count": 750 },
+      { "name": "3 star", "count": 1120 },
+      { "name": "4 star", "count": 1850 },
       { "name": "5 star", "count": 3055 }
     ]
   },
@@ -158,13 +158,13 @@
     "size": 65,
     "reviews": 1400,
     "ratingAvg": 4.3,
-    "downloads": 76000,
+    "downloads": 76,
     "ratings": [
-      { "name": "1 star", "count": 60 },
-      { "name": "2 star", "count": 90 },
-      { "name": "3 star", "count": 180 },
-      { "name": "4 star", "count": 400 },
-      { "name": "5 star", "count": 670 }
+      { "name": "1 star", "count": 360 },
+      { "name": "2 star", "count": 590 },
+      { "name": "3 star", "count": 880 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 1670 }
     ]
   },
 
@@ -177,13 +177,13 @@
     "size": 40,
     "reviews": 1700,
     "ratingAvg": 4.6,
-    "downloads": 99000,
+    "downloads": 99,
     "ratings": [
-      { "name": "1 star", "count": 30 },
-      { "name": "2 star", "count": 55 },
-      { "name": "3 star", "count": 130 },
-      { "name": "4 star", "count": 500 },
-      { "name": "5 star", "count": 985 }
+      { "name": "1 star", "count": 230 },
+      { "name": "2 star", "count": 555 },
+      { "name": "3 star", "count": 930 },
+      { "name": "4 star", "count": 1500 },
+      { "name": "5 star", "count": 1985 }
     ]
   },
   
@@ -196,12 +196,12 @@
     "size": 48,
     "reviews": 3200,
     "ratingAvg": 4.9,
-    "downloads": 450000,
+    "downloads": 45,
     "ratings": [
-      { "name": "1 star", "count": 15 },
-      { "name": "2 star", "count": 35 },
-      { "name": "3 star", "count": 80 },
-      { "name": "4 star", "count": 700 },
+      { "name": "1 star", "count":515 },
+      { "name": "2 star", "count": 935 },
+      { "name": "3 star", "count": 1280 },
+      { "name": "4 star", "count": 1700 },
       { "name": "5 star", "count": 2370 }
     ]
   },
@@ -214,12 +214,12 @@
     "size": 52,
     "reviews": 2800,
     "ratingAvg": 4.8,
-    "downloads": 390000,
+    "downloads": 39,
     "ratings": [
-      { "name": "1 star", "count": 20 },
-      { "name": "2 star", "count": 40 },
-      { "name": "3 star", "count": 90 },
-      { "name": "4 star", "count": 600 },
+      { "name": "1 star", "count": 420 },
+      { "name": "2 star", "count": 640 },
+      { "name": "3 star", "count": 990 },
+      { "name": "4 star", "count": 1600 },
       { "name": "5 star", "count": 2050 }
     ]
   },
@@ -232,12 +232,12 @@
     "size": 61,
     "reviews": 2400,
     "ratingAvg": 4.7,
-    "downloads": 320000,
+    "downloads": 32,
     "ratings": [
-      { "name": "1 star", "count": 18 },
-      { "name": "2 star", "count": 35 },
-      { "name": "3 star", "count": 85 },
-      { "name": "4 star", "count": 500 },
+      { "name": "1 star", "count": 518 },
+      { "name": "2 star", "count": 835 },
+      { "name": "3 star", "count": 1185 },
+      { "name": "4 star", "count": 1500 },
       { "name": "5 star", "count": 1762 }
     ]
   },
@@ -250,12 +250,12 @@
     "size": 44,
     "reviews": 1900,
     "ratingAvg": 4.6,
-    "downloads": 270000,
+    "downloads": 27,
     "ratings": [
-      { "name": "1 star", "count": 22 },
-      { "name": "2 star", "count": 48 },
-      { "name": "3 star", "count": 95 },
-      { "name": "4 star", "count": 420 },
+      { "name": "1 star", "count": 222 },
+      { "name": "2 star", "count": 548 },
+      { "name": "3 star", "count": 995 },
+      { "name": "4 star", "count": 1120 },
       { "name": "5 star", "count": 1315 }
     ]
   },
@@ -268,12 +268,12 @@
     "size": 39,
     "reviews": 3600,
     "ratingAvg": 4.8,
-    "downloads": 520000,
+    "downloads": 52,
     "ratings": [
-      { "name": "1 star", "count": 18 },
-      { "name": "2 star", "count": 40 },
-      { "name": "3 star", "count": 120 },
-      { "name": "4 star", "count": 800 },
+      { "name": "1 star", "count": 418 },
+      { "name": "2 star", "count": 740 },
+      { "name": "3 star", "count": 1120 },
+      { "name": "4 star", "count": 1800 },
       { "name": "5 star", "count": 2622 }
     ]
   },
@@ -286,12 +286,12 @@
     "size": 56,
     "reviews": 2500,
     "ratingAvg": 4.7,
-    "downloads": 340000,
+    "downloads": 34,
     "ratings": [
-      { "name": "1 star", "count": 20 },
-      { "name": "2 star", "count": 50 },
-      { "name": "3 star", "count": 110 },
-      { "name": "4 star", "count": 580 },
+      { "name": "1 star", "count": 220 },
+      { "name": "2 star", "count": 550 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 1280 },
       { "name": "5 star", "count": 1740 }
     ]
   },
@@ -304,12 +304,12 @@
     "size": 34,
     "reviews": 1800,
     "ratingAvg": 4.5,
-    "downloads": 210000,
+    "downloads": 21,
     "ratings": [
-      { "name": "1 star", "count": 25 },
-      { "name": "2 star", "count": 60 },
-      { "name": "3 star", "count": 140 },
-      { "name": "4 star", "count": 430 },
+      { "name": "1 star", "count": 125 },
+      { "name": "2 star", "count": 360 },
+      { "name": "3 star", "count": 540 },
+      { "name": "4 star", "count": 830 },
       { "name": "5 star", "count": 1145 }
     ]
   },
@@ -322,13 +322,13 @@
     "size": 29,
     "reviews": 1400,
     "ratingAvg": 4.4,
-    "downloads": 180000,
+    "downloads": 18,
     "ratings": [
-      { "name": "1 star", "count": 30 },
-      { "name": "2 star", "count": 55 },
-      { "name": "3 star", "count": 120 },
-      { "name": "4 star", "count": 360 },
-      { "name": "5 star", "count": 835 }
+      { "name": "1 star", "count": 330 },
+      { "name": "2 star", "count": 555 },
+      { "name": "3 star", "count": 1120 },
+      { "name": "4 star", "count": 1360 },
+      { "name": "5 star", "count": 1835 }
     ]
   },
   {
@@ -340,12 +340,12 @@
     "size": 41,
     "reviews": 2600,
     "ratingAvg": 4.7,
-    "downloads": 330000,
+    "downloads": 33,
     "ratings": [
-      { "name": "1 star", "count": 15 },
-      { "name": "2 star", "count": 35 },
-      { "name": "3 star", "count": 95 },
-      { "name": "4 star", "count": 600 },
+      { "name": "1 star", "count": 315 },
+      { "name": "2 star", "count": 635 },
+      { "name": "3 star", "count": 995 },
+      { "name": "4 star", "count": 1400 },
       { "name": "5 star", "count": 1855 }
     ]
   },
@@ -358,13 +358,13 @@
     "size": 31,
     "reviews": 1600,
     "ratingAvg": 4.5,
-    "downloads": 220000,
+    "downloads": 22,
     "ratings": [
-      { "name": "1 star", "count": 24 },
-      { "name": "2 star", "count": 52 },
-      { "name": "3 star", "count": 110 },
-      { "name": "4 star", "count": 410 },
-      { "name": "5 star", "count": 1004 }
+      { "name": "1 star", "count": 524 },
+      { "name": "2 star", "count": 852 },
+      { "name": "3 star", "count": 1110 },
+      { "name": "4 star", "count": 1610 },
+      { "name": "5 star", "count": 2004 }
     ]
   }
 ]
