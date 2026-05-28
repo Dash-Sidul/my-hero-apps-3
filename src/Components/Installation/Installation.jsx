@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import InstalledApp from "../InstalledApp/InstalledApp";
 import { Link } from "react-router-dom";
+import { ToastContainer, toast } from "react-toastify";
 
 const Installation = () => {
   const [apps, setApps] = useState([]);
@@ -9,6 +10,9 @@ const Installation = () => {
     const remainingApps = apps.filter(app => JSON.parse(app.id )!== JSON.parse(id));
     setApps(remainingApps)
     localStorage.setItem("installed", JSON.stringify(remainingApps))
+    toast.success("App Uninstalled Successfully",{
+      position: "top-center"
+    });
     console.log(id);
   }
   useEffect(() => {
@@ -61,6 +65,7 @@ const Installation = () => {
           )
         }
       </div>
+      <ToastContainer></ToastContainer>
     </div>
   );
 };
