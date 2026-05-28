@@ -2,12 +2,24 @@ import { useState } from "react";
 import { AiFillLike } from "react-icons/ai";
 import { FaArrowDown, FaRegStar } from "react-icons/fa";
 import { useLoaderData, useParams } from "react-router-dom";
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 import { Bar, BarChart, Tooltip, XAxis, YAxis } from "recharts";
 
 const AppDetails = () => {
   const { id } = useParams();
   const data = useLoaderData();
   const [install, setInstall] = useState(false);
+  const handleInstall = () => {
+    setInstall(true);
+
+    toast.success("Successfully Installed", {
+      position: "top-center",
+    });
+    const installedApps = JSON.parse(localStorage.getItem("installed")) || []
+    installedApps.push(app)
+    localStorage.setItem("installed", JSON.stringify(installedApps))
+  };
 
   const app = data.find((app) => app.id == id);
   const {
@@ -57,9 +69,9 @@ const AppDetails = () => {
             </div>
           </div>
           <button
-            onClick={() => setInstall(true)}
+            onClick={handleInstall}
             disabled={install}
-            className="bg-emerald-400 text-2xl font-semibold text-white btn"
+            className={`bg-emerald-400 text-2xl disabled  font-semibold text-white btn ${install === true && "disable bg-emerald-700"}`}
           >
             {install ? "Installed" : "Install "}
           </button>
@@ -68,12 +80,19 @@ const AppDetails = () => {
       <div className="divider"></div>
       <div>
         <BarChart width={400} height={400} data={ratings}>
-          <XAxis dataKey={ratings.name}></XAxis>
+          <XAxis dataKey="name"></XAxis>
           <YAxis stroke="green"></YAxis>
           <Bar dataKey="count" fill="green" />
           <Tooltip></Tooltip>
         </BarChart>
       </div>
+      <div>
+        <p>{description}</p>
+      </div>
+      {/* <div>
+        {install == true && <div> toast.success("SuccessFully Installed")</div>}
+      </div> */}
+      <ToastContainer></ToastContainer>
     </div>
   );
 };

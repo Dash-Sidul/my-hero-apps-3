@@ -15,9 +15,9 @@ const NavBar = () => {
           <p onClick= { () => setToggle(!toggle)}>
             <CiMenuBurger></CiMenuBurger>
           </p>
-          <div className={`absolute flex flex-col ${toggle === true ? 'top-10': '-top-50'}`}>
+          <div className={`  flex flex-col ${toggle === true ? 'top-10': '-top-50'}`}>
             <Link onClick={() => setActive("home")} className={`${active === "home" ? 'text-blue-600 underline' : ''}`}>Home</Link>
-            <Link>Apps</Link>
+            <Link onClick={() => setActive("apps")} className={`${active === "apps" ? 'text-blue-600 underline' : ''}`}>Apps</Link>
             <Link>Installation</Link>
           </div>
         </div>
@@ -49,9 +49,9 @@ const NavBar = () => {
         </div> */}
       </div>
       <div className="hidden relative md:flex gap-4">
-        <Link onClick={() => setActive("home")} className={`${active === "home" ? 'text-blue-600 underline' : ''}`}>Home</Link>
-        <Link to="/apps" onClick={() => setActive("apps")} className={`${active === "apps" ? 'text-blue-600 underline' : ''}`}>Apps</Link>
-        <Link to="install" onClick={() => setActive("install")} className={`${active === "install" ? 'text-blue-600 underline' : ''}`}>Installation</Link>
+        <Link onClick={() => setActive("home")} className={`${active === "home" ? 'text-blue-600 underline' : ''} text-xl font-semibold `}>Home</Link>
+        <Link to="/apps" onClick={() => setActive("apps")} className={`${active === "apps" ? 'text-blue-600 underline' : ''} text-xl font-semibold `}>Apps</Link>
+        <Link to="install" onClick={() => setActive("install")} className={`${active === "install" ? 'text-blue-600 underline' : ''} text-xl font-semibold`}>Installation</Link>
       </div>
       <div className="">
         <Link to="https://github.com/dashboard">
