@@ -19,7 +19,7 @@ export const router = createBrowserRouter([
                 Component: HomeAndBanner,
             },
             {
-                path: 'apps',
+                path: '/apps',
                 loader: async () =>{
                     const res = await fetch("/appsData.json")
                     return res.json()
@@ -27,7 +27,7 @@ export const router = createBrowserRouter([
                 Component: Apps
             },
             {
-                path: "install",
+                path: "/install",
                 Component: Installation
             },
             {
