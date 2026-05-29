@@ -7,7 +7,7 @@ const Installation = () => {
   const [apps, setApps] = useState([]);
   const [sortedType, setSortType] = useState("");
   const handleUninstall = id =>{
-    const remainingApps = apps.filter(app => JSON.parse(app.id )!== JSON.parse(id));
+    const remainingApps = apps.filter(app => (app.id )!== (id));
     setApps(remainingApps)
     localStorage.setItem("installed", JSON.stringify(remainingApps))
     toast.success("App Uninstalled Successfully",{
